@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Практика. Сформулируйте главную идею выступления</title>
+<style>
+:root{--red:#d92235;--red-light:#fff0f1;--green:#138451;--green-light:#eaf8f0;--blue:#285eab;--blue-light:#edf4ff;--ink:#212734;--muted:#667185;--line:#e4e8ef;--bg:#f5f6f8;--white:#fff;--radius:18px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6}button{font:inherit;cursor:pointer}button:disabled{cursor:not-allowed;opacity:.45}.shell{max-width:860px;margin:25px auto;padding:0 16px 30px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px;flex-wrap:wrap}.tag{font-size:13px;color:#7a2631;background:#ffecef;padding:5px 11px;border-radius:99px;font-weight:700}.topactions{display:flex;gap:8px}.textbtn{background:white;border:1px solid var(--line);border-radius:10px;padding:8px 12px;color:#424c60;font-size:13px;font-weight:650}.textbtn:hover{border-color:#b9c2d0}.panel{background:white;border:1px solid var(--line);border-radius:22px;box-shadow:0 5px 20px #1b2b4508;overflow:hidden}.head{padding:24px 30px 18px;border-bottom:1px solid var(--line)}.eyebrow{display:flex;justify-content:space-between;align-items:center;gap:14px;color:var(--muted);font-size:13px;font-weight:650;margin-bottom:10px}.progress{height:5px;background:#e9edf2;border-radius:5px;overflow:hidden;margin-top:13px}.progress>div{height:100%;background:var(--red);border-radius:5px;transition:width .25s}.head h1{font-size:clamp(22px,3.5vw,29px);line-height:1.2;letter-spacing:-.02em;margin:0}.body{padding:24px 30px 27px;min-height:310px}.body p{margin:0 0 14px}.body p:last-child{margin-bottom:0}.subheading{color:#4b5568;font-size:13px;letter-spacing:.055em;text-transform:uppercase;font-weight:800;margin-bottom:10px}.case{border-left:4px solid var(--red);background:#fbf7f7;padding:17px 18px;border-radius:0 12px 12px 0;margin:18px 0}.case p{margin:0 0 13px}.case p:last-child{margin-bottom:0}.question{font-size:18px;font-weight:750;line-height:1.45;margin:10px 0 18px}.options{display:grid;gap:10px}.option{display:flex;width:100%;text-align:left;align-items:flex-start;gap:12px;padding:16px;border:1.5px solid #dce2eb;border-radius:12px;background:white;color:var(--ink);transition:background .15s,border .15s}.option:hover:not(:disabled){border-color:#98b7e9}.option .letter{display:grid;place-items:center;flex:none;width:29px;height:29px;border-radius:8px;background:#f1f3f7;color:#566275;font-size:14px;font-weight:800}.option .copy{flex:1}.option.selected{background:var(--blue-light);border-color:var(--blue)}.option.selected .letter{background:var(--blue);color:white}.option.correct{background:var(--green-light);border-color:var(--green)}.option.correct .letter{background:var(--green);color:white}.option.wrong{background:var(--red-light);border-color:var(--red)}.option.wrong .letter{background:var(--red);color:white}.feedback{margin-top:15px;padding:16px 18px;border-radius:12px;border:1px solid #dce2eb;background:#f8fafc}.feedback.ok{border-color:#bee5d0;background:#f0fbf4}.feedback.no{border-color:#f3c3ca;background:#fff6f7}.feedback strong{display:block;margin-bottom:6px}.feedback p{font-size:14px;line-height:1.6}.quote{font-size:17px;font-weight:650;line-height:1.6;padding:19px;border:1px solid #e7e8ef;border-radius:14px;background:#f8f9fb;margin:15px 0 22px}.footer{border-top:1px solid var(--line);display:flex;align-items:center;gap:10px;justify-content:space-between;padding:18px 30px;background:#fff}.navleft{display:flex;gap:8px;align-items:center}.smallnote{color:var(--muted);font-size:12px}.btn{border-radius:11px;border:1px solid #cdd5e0;background:white;padding:11px 18px;font-weight:750}.btn.primary{background:var(--red);border-color:var(--red);color:white}.btn.primary:hover:not(:disabled){background:#b91e2e}.btn:hover:not(:disabled):not(.primary){background:#f5f6f8}.result{background:#f5faf7;border-radius:15px;padding:22px;border:1px solid #c8e6d4;margin:18px 0}.result h2{margin:0 0 9px;font-size:16px;color:#185b3d}.result p{font-size:19px;font-weight:700;line-height:1.55}.steps{display:flex;gap:6px;flex-wrap:wrap}.stepmark{width:7px;height:7px;border-radius:50%;background:#d1d8e2}.stepmark.done{background:var(--red)}.modal{position:fixed;inset:0;background:#152039a8;display:flex;align-items:center;justify-content:center;padding:20px;z-index:30}.modal[hidden]{display:none}.dialog{background:white;border-radius:18px;padding:26px;max-width:520px;width:100%;box-shadow:0 24px 70px #0a173744}.dialog h2{margin:0 0 12px;font-size:22px}.dialog p{margin:0 0 12px}.dialog button{margin-top:8px}.screen[hidden]{display:none}.note{font-size:14px;color:#596577}.hintbox{padding:13px 15px;border:1px solid #dbe4f2;border-radius:12px;background:#f6f9ff;margin-top:18px;color:#3b4c68;font-size:14px}@media(max-width:620px){.shell{margin:10px auto;padding:0 10px 14px}.head{padding:19px 18px 15px}.body{padding:20px 18px;min-height:280px}.footer{padding:14px 18px}.footer .btn{padding:10px 13px;font-size:14px}.option{padding:13px 12px;font-size:15px}.eyebrow{font-size:12px}.topactions{gap:5px}.textbtn{padding:7px 9px}.smallnote{display:none}}
+</style>
+</head>
+<body>
+<div class="shell" id="appRoot">
+  <div class="topbar"><span class="tag">Практическое задание</span><div class="topactions"><button type="button" class="textbtn" id="instruction">Инструкция</button><button type="button" class="textbtn" id="fullscreen">На весь экран</button></div></div>
+  <main class="panel" aria-live="polite">
+    <div class="head"><div class="eyebrow"><span id="stepName">Экран 1 из 4</span><span class="steps" aria-hidden="true"><i class="stepmark done"></i><i class="stepmark"></i><i class="stepmark"></i><i class="stepmark"></i></span></div><h1 id="screenTitle">Практика. Сформулируйте главную идею выступления</h1><div class="progress"><div id="progress" style="width:25%"></div></div></div>
+    <div class="body" id="body"></div>
+    <div class="footer"><div class="navleft"><button type="button" class="btn" id="back">Вернуться назад</button></div><button type="button" class="btn primary" id="forward">Начать</button></div>
+  </main>
+</div>
+<div class="modal" id="modal" hidden><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"><h2 id="dialogTitle">Как выполнять задание</h2><p>Прочитайте рабочую ситуацию. На следующих экранах выберите одну главную мысль выступления, а затем ее короткую формулировку.</p><p>Нажмите «Проверить», чтобы получить пояснение к выбранному ответу. Правильный выбор станет зеленым, неправильный — красным. При ошибке можно выбрать другой вариант и проверить его снова.</p><p>Кнопка «Вернуться назад» позволяет пересмотреть предыдущий экран без потери ответов.</p><button type="button" class="btn primary" id="closeModal">Понятно</button></div></div>
+<script>
+'use strict';
+const data=[
+ {title:'Найдите главную мысль',lead:'Вы подготовили четыре варианта главной мысли. Какой лучше передает вывод из вашего опыта?', options:[
+  {letter:'А',text:'Единая форма передачи заказов помогает отделам согласовывать действия и соблюдать установленные сроки.',reason:'Единая форма действительно помогла компании. Но главное изменение заключалось не в согласовании действий между отделами, а в том, что менеджеры стали передавать все необходимые данные сразу. Благодаря этому производство реже возвращало заказы на уточнение.'},
+  {letter:'Б',text:'Количество заказов, возвращенных на уточнение, сократилось со 120 до 35 в месяц.',reason:'Цифры подтверждают результат изменений, но не объясняют, какое действие помогло его добиться. Их лучше использовать как доказательство главной мысли.'},
+  {letter:'В',text:'Уточните обязательные данные при передаче заказов, чтобы сократить задержки и повторные обращения.',reason:'В формулировке есть конкретное действие и результат, ради которого его стоит выполнить. Слушатели смогут применить этот подход при передаче задач между своими подразделениями.'},
+  {letter:'Г',text:'Для эффективной работы отделов необходимо одновременно улучшать документооборот и взаимодействие сотрудников.',reason:'Это более широкий управленческий принцип. Он не показывает, какое именно изменение помогло компании сократить количество уточнений.'}
+ ],correct:2},
+ {title:'Сократите главную мысль',lead:'Выберите формулировку, которая сохраняет главный смысл и укладывается в 10–15 слов.',options:[
+  {letter:'А',text:'Согласовывайте обязательные сведения до передачи заказа, чтобы производство реже возвращало его на уточнение.',reason:'Формулировка содержит конкретное действие и его результат. В ней 15 слов, и она сохраняет основной вывод из кейса.'},
+  {letter:'Б',text:'Улучшайте качество обмена информацией между отделами, чтобы избежать ошибок и повысить эффективность работы.',reason:'Предложение укладывается в ограничение, но является общим. Непонятно, что именно нужно изменить в передаче заказов.'},
+  {letter:'В',text:'Введите единую форму передачи заказов, согласуйте требования и регулярно контролируйте соблюдение сроков.',reason:'Здесь перечислено несколько действий. Контроль сроков не был основным изменением в рассматриваемом случае, поэтому формулировка уводит слушателя от главного вывода.'}
+ ],correct:0}
+];
+let page=0;
+const selections=[null,null];
+const checked=[false,false];
+const $=id=>document.getElementById(id);
+const titles=['Практика. Сформулируйте главную идею выступления','Найдите главную мысль','Сократите главную мысль','Главная идея выступления'];
+function textEl(tag,html,cls=''){const e=document.createElement(tag);if(cls)e.className=cls;e.innerHTML=html;return e;}
+function render(){
+ $('screenTitle').textContent=titles[page];$('stepName').textContent=`Экран ${page+1} из 4`;$('progress').style.width=((page+1)*25)+'%';document.querySelectorAll('.stepmark').forEach((el,i)=>el.classList.toggle('done',i<=page));
+ const body=$('body');body.replaceChildren();$('back').disabled=page===0;$('back').style.visibility=page===0?'hidden':'visible';const f=$('forward');f.style.display='';
+ if(page===0){
+  body.append(textEl('div','Ситуация','subheading'));
+  body.append(textEl('p','Вы готовите выступление на профессиональной конференции о том, как вашей компании удалось сократить количество ошибок при передаче заказов между отделами.'));
+  let section=textEl('div','', 'case');section.append(textEl('p','Раньше менеджеры отдела продаж отправляли заказы в производство по электронной почте. В некоторых письмах не хватало технических требований или согласованных сроков. Сотрудникам производства приходилось запрашивать недостающую информацию, из-за чего выполнение заказов задерживалось.'));
+  section.append(textEl('p','Руководители двух отделов разработали единую форму передачи заказов с обязательными полями. Теперь менеджер должен указать все необходимые сведения, прежде чем отправить заказ в производство.'));
+  section.append(textEl('p','За четыре месяца количество заказов, которые производство возвращало на уточнение, сократилось со 120 до 35 в месяц.'));body.append(section);
+  body.append(textEl('p','<strong>Ваша задача:</strong> сформулировать главную мысль выступления, чтобы слушатели поняли, какой вывод они могут сделать из опыта вашей компании.'));
+  f.textContent='Начать';f.disabled=false;
+ }else if(page===1||page===2){
+  const idx=page-1,d=data[idx];
+  if(page===2){body.append(textEl('p','Вы выбрали основной вывод, но первоначальная формулировка получилась слишком длинной:'));body.append(textEl('div','«Для того чтобы сократить количество заказов, которые возвращаются из производства в отдел продаж на дополнительные уточнения, руководителям необходимо заранее согласовать перечень обязательных сведений и обеспечить их передачу вместе с каждым заказом».','quote'));}
+  body.append(textEl('p',d.lead,'question'));
+  const list=document.createElement('div');list.className='options';list.setAttribute('role','group');list.setAttribute('aria-label',d.lead);
+  d.options.forEach((o,i)=>{
+   const b=document.createElement('button');b.type='button';b.className='option';b.setAttribute('aria-pressed',String(selections[idx]===i));
+   if(selections[idx]===i){b.classList.add('selected');if(checked[idx])b.classList.add(i===d.correct?'correct':'wrong');}
+   const letter=document.createElement('span');letter.className='letter';letter.textContent=o.letter;
+   const label=document.createElement('span');label.className='copy';label.textContent=o.text;b.append(letter,label);
+   b.addEventListener('click',()=>{selections[idx]=i;checked[idx]=false;render();});list.append(b);
+  });body.append(list);
+  if(checked[idx]&&selections[idx]!==null){const correct=selections[idx]===d.correct;const feedback=document.createElement('div');feedback.className='feedback '+(correct?'ok':'no');feedback.setAttribute('role','status');feedback.append(textEl('strong',correct?'Верно':'Попробуйте еще раз'));feedback.append(textEl('p',d.options[selections[idx]].reason));body.append(feedback);}
+  f.textContent=checked[idx]&&selections[idx]===d.correct?'Далее':'Проверить';f.disabled=selections[idx]===null;
+ }else{
+  body.append(textEl('p','<strong>Главная идея выступления:</strong>'));
+  const r=document.createElement('div');r.className='result';r.append(textEl('h2','Ваш итог'));r.append(textEl('p','«Согласовывайте обязательные сведения до передачи заказа, чтобы производство реже возвращало его на уточнение».'));body.append(r);
+  body.append(textEl('p','Вы выделили из истории компании один вывод и сформулировали его в 15 словах.'));
+  body.append(textEl('p','Теперь результаты проекта — снижение числа возвратов со 120 до 35 в месяц — можно использовать в выступлении как доказательство этой идеи.'));
+  f.textContent='Завершить задание';f.disabled=false;
+ }
+}
+$('back').addEventListener('click',()=>{if(page>0){page--;render();window.scrollTo(0,0);}});
+$('forward').addEventListener('click',()=>{
+ if(page===0){page=1;render();}
+ else if(page===1||page===2){const i=page-1;if(selections[i]===null)return;if(!checked[i]||selections[i]!==data[i].correct){checked[i]=true;render();return;}page++;render();}
+ else {if(confirm('Задание завершено. Начать заново?')){page=0;selections.fill(null);checked.fill(false);render();}}
+ window.scrollTo(0,0);
+});
+$('instruction').addEventListener('click',()=>{$('modal').hidden=false;$('closeModal').focus();});$('closeModal').addEventListener('click',()=>{$('modal').hidden=true;$('instruction').focus();});$('modal').addEventListener('click',e=>{if(e.target===$('modal'))$('modal').hidden=true;});window.addEventListener('keydown',e=>{if(e.key==='Escape')$('modal').hidden=true;});
+$('fullscreen').addEventListener('click',async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else if(document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen();else alert('Полноэкранный режим недоступен в этом браузере.');}catch(err){alert('Браузер не разрешил включить полноэкранный режим.');}});
+render();
+</script>
+</body>
+</html>
